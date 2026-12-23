@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #e9e8e2;
+    color: #171714;
+    font-family: 'DM Sans', sans-serif;
+    padding: 28px 40px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid #171714;
+    padding-bottom: 18px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+}
+
+nav a {
+    text-decoration: none;
+    color: #171714;
+}
+
+nav a:hover {
+    color: #e33b26;
+}
+
+/* INTRO */
+
+.intro {
+    min-height: 570px;
+    padding-top: 100px;
+    position: relative;
+}
+
+.intro p {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    margin-bottom: 35px;
+}
+
+.intro h1 {
+    font-size: clamp(65px, 10vw, 150px);
+    line-height: 0.88;
+    letter-spacing: -9px;
+    font-weight: 500;
+}
+
+/* CATEGORIES */
+
+.category {
+    border-top: 1px solid #171714;
+    padding: 35px 0 90px;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: start;
+}
+
+.category span {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+}
+
+.category h2 {
+    font-size: clamp(45px, 7vw, 100px);
+    font-weight: 400;
+    letter-spacing: -5px;
+}
+
+/* ABOUT */
+
+.about {
+    border-top: 1px solid #171714;
+    padding: 60px 0 120px;
+}
+
+.about h2 {
+    font-size: 70px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid #171714;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .intro {
+        min-height: 430px;
+        padding-top: 100px;
+    }
+
+    .intro h1 {
+        letter-spacing: -4px;
+    }
+
+    .category {
+        grid-template-columns: 45px 1fr;
+    }
+
+    .category h2 {
+        letter-spacing: -2px;
+    }
+}
